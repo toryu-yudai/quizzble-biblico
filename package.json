@@ -1,0 +1,44 @@
+{
+  "name": "quizzble-biblico",
+  "version": "1.0.0",
+  "description": "Quizzble Bíblico — duelos de conhecimento bíblico em tabuleiro, multiplayer em tempo real para até 4 jogadores. Temas: Velho Testamento, Profetas e Personagens, Versículos, Novo Testamento, The Chosen e Lugares Bíblicos.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run_all.js",
+    "test:banco": "node test/bank.js",
+    "test:multi": "node test/multi_bots.js",
+    "test:rapido": "node test/quick_t149.js",
+    "test:smoke": "node test/smoke_socket.js"
+  },
+  "keywords": [
+    "quiz",
+    "biblia",
+    "biblico",
+    "the-chosen",
+    "multiplayer",
+    "socket-io",
+    "nodejs",
+    "game",
+    "pt-br",
+    "tabuleiro"
+  ],
+  "author": "Daniel Isamu",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.22.3",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "socket.io-client": "^4.8.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toryu-yudai/quizzble-biblico.git"
+  }
+}
