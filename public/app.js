@@ -86,7 +86,7 @@
   inputNome.addEventListener("input", function () { setNome(inputNome.value); });
   inputRapidoNome.addEventListener("input", function () { setNome(inputRapidoNome.value); });
   // ---------- Personagem ----------
-  function meuPerso() { var v = parseInt(localStorage.getItem("lab_perso"), 10); return v >= 0 && v < 4 ? v : 0; }
+  function meuPerso() { var v = parseInt(localStorage.getItem("lab_perso"), 10); return v >= 0 && v < Personagens.NOMES.length ? v : 0; }
   function desenhaEscolhaPerso() {
     var box = $("#escolha-perso"); box.innerHTML = "";
     Personagens.NOMES.forEach(function (n, i) {

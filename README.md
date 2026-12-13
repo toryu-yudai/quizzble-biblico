@@ -15,16 +15,18 @@ Jogo de duelos de conhecimento bíblico em tabuleiro, em português, para jogar 
 | 🎬 **The Chosen (série de TV)** | personagens, episódios, elenco e bastidores da série *The Chosen*. É uma adaptação dramática: as perguntas falam da série, não do texto bíblico literal |
 | ⛰️ **Lugares Bíblicos** | cidades, montes, rios, mares, desertos, regiões e jornadas |
 
-São 324 perguntas, cada uma com dificuldade 1 (fácil), 2 (médio) ou 3 (difícil), respostas alternativas aceitas ao digitar e alternativas erradas escritas à mão.
+São 339 perguntas, cada uma com dificuldade 1 (fácil), 2 (médio) ou 3 (difícil), respostas alternativas aceitas ao digitar e alternativas erradas escritas à mão.
 
 | Tema | Fácil | Médio | Difícil | Total |
 |---|---|---|---|---|
 | Velho Testamento | 28 | 24 | 7 | 59 |
-| Profetas e Personagens | 15 | 28 | 13 | 56 |
-| Versículos | 11 | 30 | 14 | 55 |
+| Profetas e Personagens | 15 | 35 | 13 | 63 |
+| Versículos | 11 | 38 | 14 | 63 |
 | Novo Testamento | 23 | 23 | 11 | 57 |
 | The Chosen | 11 | 15 | 19 | 45 |
 | Lugares Bíblicos | 13 | 23 | 16 | 52 |
+
+Pegadinha: 15 perguntas **“Quem disse isso?”** misturam frases da banda Linkin Park com versículos reais; a banda aparece como resposta ou como alternativa, para ninguém adivinhar pelo formato.
 
 ## Modos de jogo
 
@@ -56,7 +58,7 @@ Ou crie um **Web Service** comum com Build Command `npm install` e Start Command
 - `public/shared/bank.js`: temas, conferência de respostas e alternativas
 - `public/shared/q_*.js`: bancos de perguntas (formato `dif|grupo|pergunta|resposta|variantes|erradas`)
 - `public/app.js`, `public/index.html`, `public/style.css`: cliente
-- `public/personagens.js`: personagens (Pastor, Profetisa, Pescador e Ovelhinha)
+- `public/personagens.js`: personagens (Pastor, Profetisa, Pescador, Ovelhinha, Rael e Lari)
 
 ## Contato e doações
 

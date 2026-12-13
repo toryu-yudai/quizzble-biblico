@@ -56,4 +56,11 @@ var PROFETAS_TXT = String.raw`
 2|evangelhos|Qual fariseu foi encontrar Jesus de noite para conversar?|Nicodemos||Gamaliel;José de Arimateia;Simão;Caifás
 3|igreja|Qual casal de fabricantes de tendas trabalhou com Paulo em Corinto?|Áquila e Priscila|Aquila e Priscila;Priscila e Áquila|Ananias e Safira;Zacarias e Isabel;Andrônico e Júnia;Filemom e Áfia
 1|evangelhos|Qual rei mandou matar os meninos de Belém?|Herodes|Herodes, o Grande;Herodes o Grande|Pilatos;César;Arquelau;Agripa
+2|quem|Quem disse isso? “Lava o veneno da minha pele, mostra-me como ser íntegro outra vez.”|Linkin Park|linkin park;LinkinPark;Linkin|Jó;Davi;Naamã;Jeremias;Elias
+2|quem|Quem disse isso? “Não chores pelas estradas não percorridas, nem pelos caminhos deixados de lado.”|Linkin Park|linkin park;LinkinPark;Linkin|Jeremias;Salomão;Isaías;Davi;Jó
+2|quem|Quem disse isso? “Estamos construindo tudo só para derrubar, construindo só para queimar até o chão.”|Linkin Park|linkin park;LinkinPark;Linkin|Jeremias;Isaías;Salomão;Ezequiel;Amós
+2|quem|Quem disse isso? “A minha alma está cansada da minha vida; darei livre curso à minha queixa, falarei na amargura da minha alma.”|Jó|Jo|Linkin Park;Jeremias;Elias;Davi;Salomão
+2|quem|Quem disse isso? “Estou cansado do meu gemido; toda noite inundo de lágrimas o meu leito.”|Davi||Linkin Park;Jó;Elias;Jeremias;Salomão
+2|quem|Quem disse isso? “Por que saí do ventre, para ver trabalho e tristeza, e para que os meus dias se consumam na vergonha?”|Jeremias||Linkin Park;Jó;Davi;Elias;Jonas
+2|quem|Quem disse isso? “Aquilo que eu mais temia me sobreveio, e o que eu receava me aconteceu.”|Jó|Jo|Linkin Park;Davi;Jeremias;Elias;Salomão
 `;

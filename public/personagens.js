@@ -1,6 +1,6 @@
-// Personagens do Quizzble Bíblico: 4 bonequinhos originais em SVG (pastor, profetisa, pescador e ovelhinha). A roupa usa a cor do jogador.
+// Personagens do Quizzble Bíblico: 6 bonequinhos originais em SVG (pastor, profetisa, pescador, ovelhinha, Rael e Lari). A roupa usa a cor do jogador.
 (function () {
-  var NOMES = ["Pastor", "Profetisa", "Pescador", "Ovelhinha"];
+  var NOMES = ["Pastor", "Profetisa", "Pescador", "Ovelhinha", "Rael", "Lari"];
   function olhos(x1, x2, y, fechado, cor) {
     cor = cor || "#1f2937";
     return fechado
@@ -58,6 +58,33 @@
         '<g fill="#fbf7ee"><circle cx="15.5" cy="10.5" r="3"/><circle cx="20" cy="9" r="3.4"/><circle cx="24.5" cy="10.5" r="3"/></g>' +
         olhos(16.8, 23.2, 18, f, "#ffffff") + '<ellipse cx="20" cy="22.5" rx="1.4" ry="1" fill="#f9a8b8"/>' +
         '<path d="M15 27l5 2 5-2-1.5 3.5L20 29l-3.5 1.5z" fill="' + cor + '"/>';
+    },
+    // 4 Rael: rei musculoso (ombros largos, braços fortes) com coroa dourada
+    function (cor, f) {
+      return SOMBRA + '<rect x="14.4" y="39.5" width="5" height="6" rx="2" fill="#5b4636"/><rect x="20.6" y="39.5" width="5" height="6" rx="2" fill="#5b4636"/>' +
+        '<path d="M7 41q-1.5-14 13-14t13 14z" fill="' + cor + '" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>' +
+        '<path d="M13.5 30.5q6.5 4.5 13 0" stroke="rgba(0,0,0,.18)" stroke-width=".7" fill="none"/>' +
+        '<path d="M20 32v8.5M17.2 35.5h5.6M17.6 38.5h4.8" stroke="rgba(0,0,0,.16)" stroke-width=".6" fill="none" stroke-linecap="round"/>' +
+        '<path d="M8.6 30.5q-4.6 1.2-4.2 6t4.6 3.2q2-3.8-.4-9.2z" fill="' + PELE + '" stroke="rgba(0,0,0,.15)" stroke-width=".5"/>' +
+        '<path d="M31.4 30.5q4.6 1.2 4.2 6t-4.6 3.2q-2-3.8.4-9.2z" fill="' + PELE + '" stroke="rgba(0,0,0,.15)" stroke-width=".5"/>' +
+        '<circle cx="6.6" cy="33.8" r="2.3" fill="' + PELE + '"/><circle cx="33.4" cy="33.8" r="2.3" fill="' + PELE + '"/>' +
+        '<path d="M6.2 35.6q1.4.6 2.6-.2M31.2 35.4q1.2.8 2.6.2" stroke="rgba(0,0,0,.18)" stroke-width=".5" fill="none"/>' +
+        '<circle cx="20" cy="17.8" r="9.2" fill="' + PELE + '"/>' +
+        '<path d="M10.9 16.8Q10.4 7.4 20 7.2T29.1 16.8Q27.3 12.4 24 13L22.4 10.8 20 13 17.4 10.8 16 13.2Q12.8 12.6 10.9 16.8z" fill="#2b1d12"/>' +
+        '<path d="M12.6 9.2 12 2.8l4 3.4L20 1.4l4 4.8 4-3.4-.6 6.4z" fill="#e0b93a" stroke="#9a7a1a" stroke-width=".6" stroke-linejoin="round"/><rect x="12.4" y="8.2" width="15.2" height="2.2" rx=".8" fill="#c9a227" stroke="#9a7a1a" stroke-width=".4"/><circle cx="20" cy="9.3" r=".9" fill="#b91c1c"/><circle cx="15" cy="9.3" r=".7" fill="#2563eb"/><circle cx="25" cy="9.3" r=".7" fill="#16a34a"/>' +
+        olhos(16.6, 23.4, 18.4, f) + '<path d="M14.8 16.2l3-.6M25.2 16.2l-3-.6" stroke="#2b1d12" stroke-width=".9" stroke-linecap="round"/>' + BOCHECHA + SORRISO;
+    },
+    // 5 Lari: cabelo longo e coroa dourada
+    function (cor, f) {
+      return SOMBRA + '<path d="M8.5 19q-2.5 15 3.5 20.5h16q6-5.5 3.5-20.5z" fill="#6b3e1e"/>' +
+        '<rect x="15" y="39.5" width="4" height="5.5" rx="2" fill="' + PELE + '"/><rect x="21" y="39.5" width="4" height="5.5" rx="2" fill="' + PELE + '"/>' +
+        '<path d="M10.5 42 15 28h10l4.5 14z" fill="' + cor + '" stroke="rgba(0,0,0,.25)" stroke-width=".8"/>' +
+        '<circle cx="12.3" cy="35" r="1.9" fill="' + PELE + '"/><circle cx="27.7" cy="35" r="1.9" fill="' + PELE + '"/>' +
+        '<circle cx="20" cy="17.5" r="9.5" fill="' + PELE + '"/>' +
+        '<path d="M10 18Q9.5 7 20 7T30 18Q27.5 11 20 11.8 12.5 11 10 18z" fill="#6b3e1e"/>' +
+        '<path d="M9.6 19q-1.2 9 1 15M30.4 19q1.2 9-1 15" stroke="#5a3318" stroke-width="1.6" fill="none" stroke-linecap="round"/>' +
+        '<path d="M12.6 9.2 12 2.8l4 3.4L20 1.4l4 4.8 4-3.4-.6 6.4z" fill="#e0b93a" stroke="#9a7a1a" stroke-width=".6" stroke-linejoin="round"/><rect x="12.4" y="8.2" width="15.2" height="2.2" rx=".8" fill="#c9a227" stroke="#9a7a1a" stroke-width=".4"/><circle cx="20" cy="9.3" r=".9" fill="#b91c1c"/><circle cx="15" cy="9.3" r=".7" fill="#2563eb"/><circle cx="25" cy="9.3" r=".7" fill="#16a34a"/>' +
+        olhos(16.5, 23.5, 18.2, f) + '<path d="M14.6 16.4l-1-.9M25.4 16.4l1-.9" stroke="#1f2937" stroke-width=".7" stroke-linecap="round"/>' + BOCHECHA + SORRISO;
     }
   ];
   function svg(id, cor, fechado) { return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48">' + DESENHO[id] (cor, fechado) + "</svg>"; }

@@ -10,7 +10,7 @@ function roda(arq) { console.log("\n▶ " + arq); const r = spawnSync(process.ex
   const srv = spawn(process.execPath, ["server.js"], { cwd: raiz, env: { ...process.env, PORT, LAB_TEST: "1", TIME_SCALE: "0.05" }, stdio: ["ignore", "pipe", "pipe"] });
   let erros = ""; srv.stderr.on("data", (d) => (erros += d));
   await new Promise((r) => srv.stdout.once("data", r));
-  for (const t of ["smoke_socket.js", "quick_t149.js", "multi_bots.js"]) ok = roda(t) && ok;
+  for (const t of ["smoke_socket.js", "linkin_personagens.js", "quick_t149.js", "multi_bots.js"]) ok = roda(t) && ok;
   srv.kill(); await new Promise((r) => srv.once("exit", r));
   if (erros.trim()) { console.error("Erros do servidor:\n" + erros); ok = false; }
   console.log(ok ? "\nTODOS OS TESTES: OK" : "\nTODOS OS TESTES: FALHOU");

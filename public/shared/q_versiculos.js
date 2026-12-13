@@ -55,4 +55,12 @@ var VERSICULOS_TXT = String.raw`
 2|capitulo|“Ainda que eu ande pelo vale da sombra da morte, não temerei mal nenhum...” Em qual Salmo está?|23|Salmo 23;Vinte e três|91;1;51;121
 2|completar|Complete: “Eu sou a videira, vós, os...”|ramos|ramo|frutos;galhos;servos;discípulos
 1|quem|Jesus disse: “Deixai vir a mim os pequeninos”. A quem ele se referia?|Às crianças|Crianças;Criancas;As crianças|Aos doentes;Aos pobres;Aos discípulos;Aos anjos
+2|quem|Quem disse isso? “Que a misericórdia venha e lave o que eu fiz.”|Linkin Park|linkin park;LinkinPark;Linkin|Davi;Jó;Paulo;Isaías;Pedro
+2|quem|Quem disse isso? “E a sombra do dia abraçará o mundo em cinzas, e o sol se porá por você.”|Linkin Park|linkin park;LinkinPark;Linkin|Isaías;Joel;João;Jeremias;Ezequiel
+2|quem|Quem disse isso? “Quando a vida nos deixa cegos, o amor nos mantém bondosos.”|Linkin Park|linkin park;LinkinPark;Linkin|Paulo;João;Salomão;Pedro;Tiago
+2|quem|Quem disse isso? “Quando minha hora chegar, esquece o mal que eu fiz.”|Linkin Park|linkin park;LinkinPark;Linkin|Davi;Sansão;Pedro;Jó;Salomão
+2|quem|Quem disse isso? “Porque o bem que eu quero, isso não faço; mas o mal que não quero, esse faço.”|Paulo|Apóstolo Paulo|Linkin Park;Davi;Pedro;João;Tiago
+2|quem|Quem disse isso? “Esperamos pela luz, e eis que só há trevas; pelo resplendor, mas andamos em escuridão.”|Isaías|Isaias|Linkin Park;Jó;João;Jeremias;Habacuque
+2|quem|Quem disse isso? “Aborreci esta vida, porque tudo o que se faz debaixo do sol me era penoso; tudo é vaidade e correr atrás do vento.”|Salomão|Salomao|Linkin Park;Jó;Jeremias;Davi;Isaías
+2|quem|Quem disse isso? “Na muita sabedoria há muito desgosto; e quem aumenta o conhecimento, aumenta a dor.”|Salomão|Salomao|Linkin Park;Paulo;Isaías;Jó;Davi
 `;

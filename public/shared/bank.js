@@ -97,9 +97,13 @@
       vistos[k] = 1; escolhidas.push(txt);
     }
     var mesmo = Q.filter(function (o) { return o.tema === q.tema && o.id !== q.id; });
-    if (q.erradas && q.erradas.length) shuffle(q.erradas.slice(), rng).forEach(pega);
-    shuffle(mesmo.filter(function (o) { return o.grupo === q.grupo; }), rng).forEach(function (o) { pega(o.resposta); });
-    shuffle(mesmo.slice(), rng).forEach(function (o) { pega(o.resposta); });
+    // Pegadinhas: "Linkin Park" entre as erradas aparece sempre, mesmo nas rodadas de 4 opções.
+    if (q.erradas && q.erradas.length) { q.erradas.filter(function (x) { return norm(x) === "linkin park"; }).forEach(pega); shuffle(q.erradas.slice(), rng).forEach(pega); }
+    // "Linkin Park" só entra como alternativa quando a pergunta o lista nas erradas (pegadinhas aprovadas).
+    var podeLP = !!(q.erradas && q.erradas.some(function (x) { return norm(x) === "linkin park"; }));
+    function pegaResp(o) { if (!podeLP && norm(o.resposta) === "linkin park") return; pega(o.resposta); }
+    shuffle(mesmo.filter(function (o) { return o.grupo === q.grupo; }), rng).forEach(pegaResp);
+    shuffle(mesmo.slice(), rng).forEach(pegaResp);
     var ops = shuffle(escolhidas.concat([q.resposta]), rng);
     return { opcoes: ops, correta: ops.indexOf(q.resposta) };
   }
@@ -108,7 +112,7 @@
     return Q.filter(function (q) { return (!temas || temas.indexOf(q.tema) >= 0) && (!dif || q.dif === dif); });
   }
 
-  var VERSAO = "b1"; // subir a cada publicação: cliente com versão diferente recarrega sozinho
+  var VERSAO = "b2"; // subir a cada publicação: cliente com versão diferente recarrega sozinho
   var Rapidos = isNode ? require("./modos_rapidos.js") : root.ModosRapidos;
   // Modos rápidos (os tipos internos "bandeira" e "artes" foram mantidos para não mexer no motor de salas):
   // bandeira = Modo Relâmpago (todos os temas, fácil/médio) · artes = Modo Versículos (tema Versículos)

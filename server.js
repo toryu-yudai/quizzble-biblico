@@ -15,7 +15,7 @@ const ehRapido = (s) => s && (s.tipo === "bandeira" || s.tipo === "artes");
 const CORES = ["vermelho", "azul", "amarelo", "verde"];
 const ESPECIAIS = ["bonus", "bonus", "desafio", "desafio", "sorte", "sorte"]; // posições sorteadas a cada partida
 const TOTAL_CUSTOM = 30; // casas de tema no tabuleiro customizado (+6 especiais = 36)
-const perso = (v) => (Number.isInteger(v) && v >= 0 && v < 4 ? v : 0);
+const perso = (v) => (Number.isInteger(v) && v >= 0 && v < 6 ? v : 0);
 const SORTE = ["vida", "cerebro", "dobro", "bloqueio", "caveira"];
 
 const app = express();
