@@ -183,6 +183,8 @@
   // ---------- Multiplayer ----------
   var sock = null, eu = null, sala = null, anterior = null, desloc = 0, posVisivel = {}, animPassos = null;
   function conecta(cb) {
+    // servidor gratuito ainda acordando (tela de espera aberta): espera ele responder antes de abrir o socket
+    if (window.LAB_ACORDADO && !window.LAB_ACORDADO.ok) { window.LAB_ACORDADO.quando(function () { conecta(cb); }); return; }
     if (sock) { if (sock.connected) cb && cb(); else sock.once("connect", function () { cb && cb(); }); return; }
     sock = io(window.LAB_SERVIDOR || undefined, { transports: ["websocket", "polling"] });
     window.__lab = { sock: function () { return sock; }, sala: function () { return sala; }, eu: function () { return eu; } };

@@ -1,5 +1,6 @@
 /* Quizzble Bíblico — paleta azul-marinho, pergaminho e dourado */
 :root {
+  --ac-brilho1: rgba(190, 151, 45, .28); --ac-brilho2: rgba(190, 151, 45, .22);
   --laranja: #be972d; --laranja2: #cfa633; --laranja3: #d7b455; --laranjaEsc: #967723;
   --branco: #ffffff; --creme: #f4ead0; --texto: #1c2340; --suave: #8a5a35; --borda: #ead8a5;
   --sombra: 0 14px 40px rgba(0, 0, 0, .45);

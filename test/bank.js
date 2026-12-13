@@ -30,6 +30,13 @@ for (const tipo of ["bandeira", "artes"]) {
   const usados = [];
   for (let i = 0; i < 30; i++) { const r = tipo === "artes" ? B.geraArte(usados) : B.geraBandeira(usados); ok(r.opcoes.length === 4 && r.opcoes[r.correta] === r.resposta, "modo rápido " + tipo); if (tipo === "artes") ok(r.tema === "versiculos", "Modo Versículos só usa o tema Versículos"); usados.push(r.chave); }
 }
+// O navegador precisa carregar os 6 bancos de perguntas antes do bank.js (senão o Modo solo fica com 0 cartas).
+const html = require("fs").readFileSync(require("path").join(__dirname, "..", "public", "index.html"), "utf8");
+const posBank = html.indexOf("shared/bank.js");
+for (const f of ["q_velho_testamento", "q_profetas", "q_versiculos", "q_novo_testamento", "q_the_chosen", "q_lugares"]) {
+  const i = html.indexOf("shared/" + f + ".js");
+  ok(i > 0 && i < posBank, "index.html carrega " + f + ".js antes de bank.js");
+}
 console.log("Perguntas por tema:", JSON.stringify(cont), "| total:", B.perguntas.length);
 console.log(falhas ? "RESULTADO: FALHOU (" + falhas + ")" : "RESULTADO: OK");
 process.exit(falhas ? 1 : 0);
