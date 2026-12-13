@@ -112,7 +112,7 @@
     return Q.filter(function (q) { return (!temas || temas.indexOf(q.tema) >= 0) && (!dif || q.dif === dif); });
   }
 
-  var VERSAO = "b3"; // subir a cada publicação: cliente com versão diferente recarrega sozinho
+  var VERSAO = "b4"; // subir a cada publicação: cliente com versão diferente recarrega sozinho
   var Rapidos = isNode ? require("./modos_rapidos.js") : root.ModosRapidos;
   // Modos rápidos (os tipos internos "bandeira" e "artes" foram mantidos para não mexer no motor de salas):
   // bandeira = Modo Relâmpago (todos os temas, fácil/médio) · artes = Modo Versículos (tema Versículos)
